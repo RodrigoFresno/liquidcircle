@@ -4,8 +4,12 @@ Versão estática para GitHub Pages, baseada no componente Liquid Glass de StarK
 
 ## Recursos
 - Efeito WebGL2 com refração, ampliação, aberração cromática, brilho e ondulações.
+- Modos claro e escuro.
+- Controle para ligar/desligar o brilho central da lente.
+- Controle para alternar entre esfera estável e movimento gelatinoso original.
 - Fundo claro com luz ambiente e cores pastéis em movimento.
-- Envio de logo em PNG, JPG, WebP ou SVG.
+- Escolha de imagem de fundo independente da foto/arte principal.
+- Envio de foto em PNG, JPG, WebP ou SVG, com controle de tamanho.
 - Alternância entre lente circular e quadrado arredondado.
 - Exportação PNG com transparência fora da silhueta selecionada.
 - Manifesto PWA e service worker para instalação na tela inicial.
